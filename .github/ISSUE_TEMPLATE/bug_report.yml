@@ -1,0 +1,43 @@
+name: バグ報告 / Bug Report
+description: 不具合や表示崩れを報告する / Report a bug or visual issue
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: env
+    attributes:
+      label: Minecraft バージョン & ローダー / Version & Loader
+      options:
+        - "1.21.1 - NeoForge"
+        - "1.21.1 - Fabric"
+        - "1.20.4 - Forge"
+        - "1.20.4 - Fabric"
+        - "1.20.1 - Forge"
+        - "1.20.1 - Fabric"
+        - "1.19.2 - Fabric"
+        - "1.12.2 - Forge"
+        - "1.7.10 - Forge"
+    validations:
+      required: true
+
+  - type: input
+    id: mod_version
+    attributes:
+      label: MODのバージョン / Mod Version
+      placeholder: "例: 0.1.0-beta"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 不具合の内容 / Description
+      description: どのブロックで何が起きたか詳しく書いてください / Describe what happened and which block is affected.
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: ログ・スクリーンショット / Logs or Screenshots
+      description: テクスチャやモデルの表示バグの場合はスクショを貼ってください。クラッシュ時は mclo.gs などのURLを貼ってください。

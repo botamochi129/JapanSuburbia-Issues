@@ -1,0 +1,18 @@
+name: 建材・機能リクエスト / Block & Feature Request
+description: 追加してほしい日本の建材や機能を提案する / Suggest new Japanese building blocks or features
+title: "[Request] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: 追加してほしい建材・機能 / Idea
+      description: 具体的な名称や用途を教えてください。
+    validations:
+      required: true
+
+  - type: textarea
+    id: reference
+    attributes:
+      label: 参考画像や補足 / Reference Images or Details
+      description: 実物の写真や参考URLがあれば貼ってください。
