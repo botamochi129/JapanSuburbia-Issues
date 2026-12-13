@@ -20,7 +20,7 @@
 3. **「バグ報告 / Bug Report」** または **「建材・機能リクエスト / Block & Feature Request」** を選択し、フォームに沿って記入して送信してください。
 
 ### 報告前のお願い
-* **対応バージョンをご確認ください**：現在サポートしているのは `1.19.2 (Fabric)`、`1.20.1 (Forge/Fabric)`、`1.20.4 (Forge/Fabric)`、`1.21.1 (NeoForge/Fabric)` のみです。これら以外のバージョンやバックポート要望は受け付けておりません。
+* **対応バージョンをご確認ください**：現在サポートしているのは `1.7.10 (Forge)`、`1.12.2 (Forge)`、`1.19.2 (Fabric)`、`1.20.1 (Forge/Fabric)`、`1.20.4 (Forge/Fabric)`、`1.21.1 (NeoForge/Fabric)` のみです。これら以外のバージョンやバックポート要望は受け付けておりません。
 * **重複チェック**：同じ内容のIssueがすでに投稿されていないか確認してください。
 * **ログと画像**：クラッシュする場合は `latest.log` や `crash-report` を [mclo.gs](https://mclo.gs) 等にアップロードしてURLを貼ってください。テクスチャやモデルの表示崩れはスクリーンショットを添付していただけると助かります。
 
@@ -46,7 +46,7 @@ Because the source code and assets (textures, 3D models, etc.) are closed-source
 3. Choose **Bug Report** or **Block & Feature Request** and fill out the template.
 
 ### Guidelines Before Posting
-* **Supported Versions Only**: Currently supported versions are `1.19.2 (Fabric)`, `1.20.1 (Forge/Fabric)`, `1.20.4 (Forge/Fabric)`, and `1.21.1 (NeoForge/Fabric)`. Requests for unsupported versions or backports will be closed.
+* **Supported Versions Only**: Currently supported versions are `1.7.10 (Forge)`, `1.12.2 (Forge)`, `1.19.2 (Fabric)`, `1.20.1 (Forge/Fabric)`, `1.20.4 (Forge/Fabric)`, and `1.21.1 (NeoForge/Fabric)`. Requests for unsupported versions or backports will be closed.
 * **Check for Duplicates**: Please search existing issues before opening a new one.
 * **Provide Logs & Screenshots**: For crashes, please upload your `latest.log` or crash report to a paste site like [mclo.gs](https://mclo.gs) and include the link. For visual/model bugs, please attach screenshots.
 
